@@ -5,7 +5,7 @@
 #include <string.h>
 #include <stdint.h>
 
-// Gerador congruencial de 32 bits para repetir a demonstracao.
+// Gerador congruencial de 32 bits para repetir a demonstracao
 static unsigned prioridade(uint32_t *estado) {
     *estado = (uint32_t)(1664525UL * *estado + 1013904223UL);
     return *estado >> 16;
