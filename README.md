@@ -16,6 +16,16 @@ Digite um comando por linha, com chave inteira no intervalo de int. Use `i 30` p
 
 O programa usa uma semente baseada no relógio. Para reproduzir o exemplo, use a semente fixa do modo de demonstração com `./treap --demo < exemplo.txt`. Você também pode usar seu próprio arquivo no lugar de exemplo.txt. Cada tentativa de inserção consome um sorteio. Prioridades iguais são permitidas e não provocam rotação na inserção.
 
+## Prioridades
+
+As prioridades são geradas aleatoriamente entre 1 e 100,
+utilizando a função rand() da biblioteca stdlib.h.
+
+O exemplo abaixo foi executado no macOS utilizando o modo
+de demonstração (--demo), com semente fixa srand(1).
+Os valores gerados podem variar conforme a implementação
+da biblioteca padrão de C utilizada pelo sistema operacional.
+
 ## Entrada de exemplo
 
 ```
