@@ -1,6 +1,6 @@
 # Algoritmo 13 · Treap
 
-Alexandre Fernandes --> matrícula 20250017854  
+Alexandre Fernandes, matrícula 20250017854  
 Vídeo: 
 
 ## Execução
