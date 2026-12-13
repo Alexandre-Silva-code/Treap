@@ -16,7 +16,7 @@ int buscar(const No *r, int x) {
     return 0;
 }
 
-// O filho esquerdo sobe. A subarvore intermediaria muda de pai.
+// O filho esquerdo sobe e a subarvore intermediaria muda de pai
 static No *girar_direita(No *r) {
     No *novo = r->esq;
     r->esq = novo->dir;
@@ -24,6 +24,7 @@ static No *girar_direita(No *r) {
     return novo;
 }
 
+// O filho direito sobe e a subarvore intermediaria muda de pai
 static No *girar_esquerda(No *r) {
     No *novo = r->dir;
     r->dir = novo->esq;
@@ -60,7 +61,7 @@ int remover(No **raiz, int x) {
         free(r);
         return 1;
     }
-    // Com dois filhos, promovemos o de maior prioridade.
+    // Com dois filhos, promovemos o de maior prioridade
     if (r->esq->prioridade >= r->dir->prioridade) {
         *raiz = girar_direita(r);
         return remover(&(*raiz)->dir, x);
