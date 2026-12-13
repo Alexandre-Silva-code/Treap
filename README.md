@@ -31,21 +31,21 @@ s
 
 ```
 Inserida
-Raiz 30 (15496)
+Raiz 30 (8)
 Inserida
-Raiz 10 (24200)
-  D 30 (15496)
+Raiz 10 (50)
+  D 30 (8)
 Inserida
-Raiz 20 (33046)
-  E 10 (24200)
-  D 30 (15496)
+Raiz 20 (74)
+  E 10 (50)
+  D 30 (8)
 Encontrada
-Raiz 20 (33046)
-  E 10 (24200)
-  D 30 (15496)
+Raiz 20 (74)
+  E 10 (50)
+  D 30 (8)
 Removida
-Raiz 10 (24200)
-  D 30 (15496)
+Raiz 10 (50)
+  D 30 (8)
 ```
 
 ## Organização e funcionamento
