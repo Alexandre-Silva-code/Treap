@@ -1,7 +1,6 @@
 # Algoritmo 13 · Treap
 
 Aluno: Alexandre Lacerda Fernandes Silva 
-
 Matrícula: 20250017854  
 Vídeo: 
 
