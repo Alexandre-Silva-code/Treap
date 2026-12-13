@@ -14,17 +14,24 @@ gcc -std=c11 -Wall -Wextra -pedantic main.c treap.c -o treap
 
 Digite um comando por linha, com chave inteira no intervalo de int. Use `i 30` para inserir, `b 30` para buscar, `r 30` para remover e `s` para sair. O fim do arquivo também encerra o programa. Chaves repetidas são ignoradas. A saída mostra chave (prioridade), com E para filho esquerdo e D para direito. Cada nível acrescenta dois espaços.
 
-O programa usa uma semente baseada no relógio. Para reproduzir o exemplo, use a semente fixa do modo de demonstração com `./treap --demo < exemplo.txt`. Você também pode usar seu próprio arquivo no lugar de exemplo.txt. Cada tentativa de inserção consome um sorteio. Prioridades iguais são permitidas e não provocam rotação na inserção.
-
 ## Prioridades
 
 As prioridades são geradas aleatoriamente entre 1 e 100,
 utilizando a função rand() da biblioteca stdlib.h.
 
-O exemplo abaixo foi executado no macOS utilizando o modo
-de demonstração (--demo), com semente fixa srand(1).
-Os valores gerados podem variar conforme a implementação
-da biblioteca padrão de C utilizada pelo sistema operacional.
+Na execução normal, o programa utiliza srand(time(NULL))
+para gerar uma sequência de prioridades baseada no horário atual.
+
+Para reproduzir o exemplo, execute:
+
+./treap --demo < exemplo.txt
+
+O modo de demonstração utiliza uma semente fixa, srand(1).
+O exemplo foi executado no macOS e os valores das prioridades
+podem variar conforme o sistema operacional.
+
+Prioridades iguais são permitidas e não provocam rotação
+na inserção.
 
 ## Entrada de exemplo
 
