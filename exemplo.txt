@@ -1,7 +1,7 @@
 // i 30 = inserir 30
 // b 30 = busca pelo 30
 // r 20 = remover 20
-// s = 
+// s = sair
 
 i 30                      
 i 10
