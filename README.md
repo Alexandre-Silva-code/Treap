@@ -57,7 +57,3 @@ Raiz 10 (24200)
 A busca segue as chaves menores à esquerda e as maiores à direita. Na inserção, rotações fazem o novo nó subir enquanto sua prioridade for maior que a do pai. Na remoção de um nó com dois filhos, sobe o filho de maior prioridade. Com no máximo um filho, basta ligar o pai ao filho restante ou a NULL.
 
 Com prioridades aleatórias independentes e poucos empates, as operações têm tempo esperado O(log n) e pior caso O(n). A impressão percorre os n nós e ainda escreve os espaços de recuo.
-
-## Origem
-
-Implementação de referência gerada pelo ChatGPT para estudo. Usa apenas a biblioteca padrão de C.
