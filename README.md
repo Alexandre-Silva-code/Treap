@@ -10,7 +10,6 @@ Na pasta que contém os arquivos C, compile e execute no terminal.
 
 ```sh
 gcc -std=c11 -Wall -Wextra -pedantic main.c treap.c -o treap
-./treap
 ```
 
 Digite um comando por linha, com chave inteira no intervalo de int. Use `i 30` para inserir, `b 30` para buscar, `r 30` para remover e `s` para sair. O fim do arquivo também encerra o programa. Chaves repetidas são ignoradas. A saída mostra chave (prioridade), com E para filho esquerdo e D para direito. Cada nível acrescenta dois espaços.
