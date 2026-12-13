@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 
-struct No {
+struct no {
     int chave;
     unsigned prioridade;
     No *esq, *dir;
