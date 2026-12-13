@@ -1,1 +1,63 @@
-# Treap
+# Algoritmo 13 · Treap
+
+Alexandre Fernandes · matrícula 20250017854  
+Vídeo — preencher com o link da gravação.
+
+## Execução
+
+Na pasta que contém os arquivos C, compile e execute no terminal.
+
+```sh
+gcc -std=c11 -Wall -Wextra -pedantic main.c treap.c -o treap
+./treap
+```
+
+Digite um comando por linha, com chave inteira no intervalo de int. Use `i 30` para inserir, `b 30` para buscar, `r 30` para remover e `s` para sair. O fim do arquivo também encerra o programa. Chaves repetidas são ignoradas. A saída mostra chave (prioridade), com E para filho esquerdo e D para direito. Cada nível acrescenta dois espaços.
+
+O programa usa uma semente baseada no relógio. Para reproduzir o exemplo, use a semente fixa do modo de demonstração com `./treap --demo < exemplo.txt`. Você também pode usar seu próprio arquivo no lugar de exemplo.txt. Cada tentativa de inserção consome um sorteio. Prioridades iguais são permitidas e não provocam rotação na inserção.
+
+## Entrada de exemplo
+
+```
+i 30
+i 10
+i 20
+b 30
+r 20
+s
+```
+
+## Saída esperada com --demo
+
+```
+Inserida
+Raiz 30 (15496)
+Inserida
+Raiz 10 (24200)
+  D 30 (15496)
+Inserida
+Raiz 20 (33046)
+  E 10 (24200)
+  D 30 (15496)
+Encontrada
+Raiz 20 (33046)
+  E 10 (24200)
+  D 30 (15496)
+Removida
+Raiz 10 (24200)
+  D 30 (15496)
+```
+
+## Organização e funcionamento
+
+- `main.c` lê comandos e sorteia prioridades.
+- `treap.h` declara a interface do TAD.
+- `treap.c` define os nós, as rotações, as operações e a liberação de memória.
+
+A busca segue as chaves menores à esquerda e as maiores à direita. Na inserção, rotações fazem o novo nó subir enquanto sua prioridade for maior que a do pai. Na remoção de um nó com dois filhos, sobe o filho de maior prioridade. Com no máximo um filho, basta ligar o pai ao filho restante ou a NULL.
+
+Com prioridades aleatórias independentes e poucos empates, as operações têm tempo esperado O(log n) e pior caso O(n). A impressão percorre os n nós e ainda escreve os espaços de recuo.
+
+## Origem
+
+Implementação de referência gerada pelo ChatGPT para estudo. Usa apenas a biblioteca padrão de C.

@@ -1,0 +1,16 @@
+Inserida
+Raiz 30 (15496)
+Inserida
+Raiz 10 (24200)
+  D 30 (15496)
+Inserida
+Raiz 20 (33046)
+  E 10 (24200)
+  D 30 (15496)
+Encontrada
+Raiz 20 (33046)
+  E 10 (24200)
+  D 30 (15496)
+Removida
+Raiz 10 (24200)
+  D 30 (15496)
