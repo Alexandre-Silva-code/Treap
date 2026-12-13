@@ -1,6 +1,6 @@
-i 30 // inserir 30
+i 30                      // inserir 30
 i 10
 i 20
-b 30
-r 20 // remover 20
+b 30                      // Busca pelo 30
+r 20                      // remover 20
 s
